@@ -50,7 +50,7 @@ seo_description: 신주쿠 출발 하코네 1박2일. Free Pass, 인디고·고�
 
 ### B. 황실 정원·최고급 — 고라
 
-[하코네 고라 가단](/onsen/hakone_gora_kadan_ko)
+[하코네 고라 가단](/onsen/hakone_gora_kadan_en)
 
 *   **이런 분:** 가이세키·정원·전용 노천이 목적인 기념일·스페셜 트립.
 *   **위치 감:** 고라, 미술관·산책과 묶기 좋음.

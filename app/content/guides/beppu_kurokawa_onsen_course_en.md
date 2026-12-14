@@ -23,7 +23,7 @@ Beppu is for geothermal sightseeing plus a solid hotel soak. Start with the hell
 Suggested OKOnsen anchors:
 
 *   [Beppu Daiiti Hotel](/onsen/beppu_daiiti_hotel_en)
-*   [Beppu Showaen](/onsen/beppu_showaen_en)
+*   Beppu Showaen
 
 Read the [Beppu hells tour guide](/guide/beppu_hell_tour_guide_en) for pacing. Keep lunch light — the afternoon steam and evening soak land better that way.
 

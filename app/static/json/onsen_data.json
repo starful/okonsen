@@ -1,60 +1,6 @@
 {
-  "last_updated": "2026.11.21 22:06",
+  "last_updated": "2026.12.14 18:05",
   "onsens": [
-    {
-      "id": "noboribetsu_onsen_adzuma_en",
-      "lang": "en",
-      "title": "Noboribetsu Onsen Adzuma: Hokkaido's Secluded Sanctuary of Milky-White Sulphur Baths",
-      "lat": 42.4961,
-      "lng": 141.1431,
-      "categories": [
-        "Onsen Ryokan",
-        "Hokkaido Hot Springs"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/noboribetsu_onsen_adzuma.jpg",
-      "address": "Noboribetsu, Hokkaido",
-      "published": "2026-10-27",
-      "summary": "Noboribetsu Onsen Adzuma is a quietly dignified ryokan tucked beside the sulphurous valley of Jigokudani, offering nine distinct therapeutic spring waters drawn directly from the volcanic earth. It pairs rustic Hokkaido craftsmanship with refined kaiseki cuisine built around Pacific seafood and mountain vegetables. For travelers seeking an authentic, less commercialized alternative to Noboribetsu's larger resort hotels, Adzuma delivers an intimate, onsen-first experience.",
-      "link": "/onsen/noboribetsu_onsen_adzuma_en",
-      "body_chars": 9077,
-      "body_hash": "9474ecfe19e6d69c15553c7e90b23293bb77afae"
-    },
-    {
-      "id": "jozankei_onsen_suizantei_en",
-      "lang": "en",
-      "title": "Suizantei: A Riverside Onsen Sanctuary in Jozankei, Sapporo",
-      "lat": 42.9666,
-      "lng": 141.1666,
-      "categories": [
-        "Hokkaido Onsen",
-        "Ryokan Guide"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_suizantei.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-10-27",
-      "summary": "Suizantei is a riverside ryokan in Jozankei Onsen, just an hour from Sapporo, prized for its mineral-rich alkaline waters and dramatic gorge views. This guide walks through its history, baths, cuisine, and rooms, along with practical tips for visitors. Whether you crave autumn foliage or snow-draped silence, Suizantei offers one of Hokkaido's most convenient yet immersive onsen escapes.",
-      "link": "/onsen/jozankei_onsen_suizantei_en",
-      "body_chars": 10083,
-      "body_hash": "d793ee36d4b6fe3926a10486451b8adda4d50bee"
-    },
-    {
-      "id": "jozankei_onsen_nukumorino_yado_furukawa_en",
-      "lang": "en",
-      "title": "Jozankei Onsen Nukumorino Yado Furukawa: Sapporo's Secluded River Sanctuary",
-      "lat": 42.9633,
-      "lng": 141.1633,
-      "categories": [
-        "Hokkaido Onsen",
-        "Ryokan Review"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_nukumorino_yado_furukawa.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-10-27",
-      "summary": "Nukumorino Yado Furukawa is an intimate riverside ryokan in Jozankei Onsen, just an hour from Sapporo, built around a philosophy of quiet, personal warmth. Its open-air baths overlook the rushing Toyohira River gorge, delivering a sense of wilderness immersion rarely found so close to a major city. This guide explores every layer of the property, from its mineral-rich waters to its seasonal kaiseki cuisine.",
-      "link": "/onsen/jozankei_onsen_nukumorino_yado_furukawa_en",
-      "body_chars": 9219,
-      "body_hash": "9f7b666514465e7608f0762ad8e3f82703510c72"
-    },
     {
       "id": "jozankei_onsen_kuramure_en",
       "lang": "en",
@@ -278,61 +224,6 @@
       "body_hash": "1f7085da6043631a92bafbb53df3fa737cde4920"
     },
     {
-      "id": "jozankei_onsen_chalet_ivy_jozankei_ko",
-      "lang": "ko",
-      "title": "삿포로 근교 숲속 비밀정원, 조잔케이 온천 샬레 아이비 조잔케이 완벽 가이드",
-      "lat": 42.9681,
-      "lng": 141.1681,
-      "categories": [
-        "온천 료칸",
-        "홋카이도 여행",
-        "삿포로 근교"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_chalet_ivy_jozankei.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-09-04",
-      "summary": "삿포로 시내에서 차로 한 시간 거리, 도요히라강 협곡 속에 자리한 조잔케이 온천 샬레 아이비 조잔케이는 유럽풍 산장의 정취와 홋카이도 특유의 대자연이 만나는 독특한 숙소입니다. 사계절 색을 달리하는 협곡 뷰 노천탕과 현지 식재료를 살린 프렌치 스타일 가이세키가 어우러져, 도심 근교 온천 료칸 중에서도 유독 이국적인 감성을 자아냅니다. 스키 시즌부터 단풍철까지, 홋카이도 여행의 베이스캠프로 삼기에 더없이 좋은 선택지입니다.",
-      "link": "/onsen/jozankei_onsen_chalet_ivy_jozankei_ko",
-      "body_chars": 5732,
-      "body_hash": "d83a329f7b5a8e0b6d70b78281f544abef23e97b"
-    },
-    {
-      "id": "ginzan_onsen_showakan_ko",
-      "lang": "ko",
-      "title": "긴잔온센 쇼와칸, 다이쇼 로망이 흐르는 협곡의 온천 여관 완벽 가이드",
-      "lat": 38.5712,
-      "lng": 140.5312,
-      "categories": [
-        "온천 여관",
-        "야마가타 온천"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_showakan.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-09-04",
-      "summary": "긴잔온센 쇼와칸은 다이쇼 시대의 정취가 살아 숨 쉬는 협곡 마을 한복판에서 가스등 불빛과 온천수 흐르는 소리에 둘러싸여 하룻밤을 보낼 수 있는 목조 여관이다. 은빛 광맥의 역사를 간직한 마을의 정취와 야마가타의 산해진미가 어우러진 가이세키 요리, 그리고 계절마다 다른 얼굴을 보여주는 노천탕이 여행자를 기다린다. 눈 내리는 겨울밤의 가스등 풍경만으로도 다시 찾아올 이유가 충분한 곳이다.",
-      "link": "/onsen/ginzan_onsen_showakan_ko",
-      "body_chars": 6065,
-      "body_hash": "b39b6054a0ff08c9c61b2f205b0229f30fc0a947"
-    },
-    {
-      "id": "nyuto_onsen_kuroyu_en",
-      "lang": "en",
-      "title": "Nyuto Onsen Kuroyu: Akita's Legendary Hidden Hot Spring Retreat",
-      "lat": 39.8111,
-      "lng": 140.7911,
-      "categories": [
-        "Hot Springs",
-        "Ryokan"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/nyuto_onsen_kuroyu.jpg",
-      "address": "Semboku, Akita",
-      "published": "2026-08-31",
-      "summary": "Deep in the beech forests of Nyuto Onsen, Kuroyu preserves a thatched-roof world where thermal rivers, milky sulfur baths, and irori hearths have changed little in three centuries. This is Japan's most atmospheric mixed-bathing onsen for travelers chasing authenticity over polish. Expect wood smoke, mountain silence, and water so mineral-rich it stains stone gold.",
-      "link": "/onsen/nyuto_onsen_kuroyu_en",
-      "body_chars": 7417,
-      "body_hash": "69d2e7a9094cffdf579ce31265b3565bae8e6b19"
-    },
-    {
       "id": "nyuto_onsen_ganiba_en",
       "lang": "en",
       "title": "Ganiba Onsen: The Secret Milky-White Bath Deep in Nyuto's Beech Forest",
@@ -349,43 +240,6 @@
       "link": "/onsen/nyuto_onsen_ganiba_en",
       "body_chars": 10050,
       "body_hash": "66c948cdaf0111b87d1f18407b935ee8899e0cc6"
-    },
-    {
-      "id": "jozankei_onsen_grand_blissen_hotel_en",
-      "lang": "en",
-      "title": "Jozankei Onsen Grand Blissen Hotel: Sapporo's Riverside Sanctuary of Steam and Forest",
-      "lat": 42.9622,
-      "lng": 141.1622,
-      "categories": [
-        "Hokkaido Onsen",
-        "Sapporo Hot Springs",
-        "Luxury Ryokan"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_grand_blissen_hotel.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-08-31",
-      "summary": "Tucked into the emerald gorge just an hour from downtown Sapporo, Jozankei Onsen Grand Blissen Hotel pairs mineral-rich alkaline waters with panoramic canyon views and refined Hokkaido kaiseki cuisine. It's a rare hybrid: the convenience of a city-adjacent retreat with the immersive wilderness feel of a deep mountain onsen. This guide covers everything from bath chemistry to the best train connections for planning your stay.",
-      "link": "/onsen/jozankei_onsen_grand_blissen_hotel_en",
-      "body_chars": 9572,
-      "body_hash": "148eb06ac76e5e92fab4c300ca1487d64e564b8c"
-    },
-    {
-      "id": "ginzan_onsen_izu_no_hana_ko",
-      "lang": "ko",
-      "title": "긴잔온센 이즈노하나: 다이쇼 로망과 온천이 흐르는 협곡의 숙소",
-      "lat": 38.5719,
-      "lng": 140.5319,
-      "categories": [
-        "일본 온천료칸",
-        "야마가타 여행"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_izu_no_hana.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-08-31",
-      "summary": "야마가타현 오바나자와, 눈 덮인 협곡 사이로 가스등이 켜지는 긴잔온센 골목 안쪽에 자리한 이즈노하나는 다이쇼 시대의 정취와 현대적 편안함을 동시에 품은 온천료칸이다. 긴잔강의 물소리를 배경으로 삼는 노천탕과 쇼나이·야마가타 산지의 식재료로 차려내는 가이세키 요리가 이 숙소의 진짜 매력이다. 자동차 진입이 통제된 마을 특유의 고요함 속에서 하룻밤을 보내면, 왜 이곳이 '치히로의 행방불명'의 모티브로 불리는지 자연스레 이해하게 된다.",
-      "link": "/onsen/ginzan_onsen_izu_no_hana_ko",
-      "body_chars": 5745,
-      "body_hash": "a374484f8ed6e08b3ac83e34cbab4bc82429af35"
     },
     {
       "id": "ginzan_onsen_izu_no_hana_en",
@@ -407,25 +261,6 @@
       "body_hash": "7838f1b528f409b689e3bfe7dc5b5517cff66acd"
     },
     {
-      "id": "jozankei_onsen_chalet_ivy_jozankei_en",
-      "lang": "en",
-      "title": "Chalet Ivy Jozankei: A Nordic-Inspired Onsen Retreat in the Sapporo Highlands",
-      "lat": 42.9681,
-      "lng": 141.1681,
-      "categories": [
-        "Hokkaido Onsen",
-        "Family Ryokan",
-        "Hot Spring Resort"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_chalet_ivy_jozankei.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-08-26",
-      "summary": "Chalet Ivy Jozankei blends Scandinavian-style architecture with the mineral-rich waters of Sapporo's forested onsen town, creating a hybrid retreat unlike any traditional ryokan. Guests soak in riverside baths framed by birch and maple, then retreat to warm, timber-lined rooms designed for genuine relaxation. Just an hour from Sapporo's urban core, it offers an accessible yet deeply restorative escape into Hokkaido's mountain wilderness.",
-      "link": "/onsen/jozankei_onsen_chalet_ivy_jozankei_en",
-      "body_chars": 9436,
-      "body_hash": "fa5562a889e6073f052246d1a069fc04994f88dc"
-    },
-    {
       "id": "nyuto_onsen_tae-no-yu_ko",
       "lang": "ko",
       "title": "뉴토 온천 타에노유: 유황빛 노천탕과 원시림이 빚어낸 아키타 최고의 비경",
@@ -445,24 +280,6 @@
       "body_hash": "4e93637ee37ba5a8a8125cb317378ca542ca6573"
     },
     {
-      "id": "jozankei_onsen_koyotei_en",
-      "lang": "en",
-      "title": "Jozankei Onsen Koyotei: A Riverside Retreat in Sapporo's Mountain Spa Town",
-      "lat": 42.9631,
-      "lng": 141.1631,
-      "categories": [
-        "Hokkaido Onsen",
-        "Ryokan Guide"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_koyotei.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-08-15",
-      "summary": "Jozankei Onsen Koyotei blends riverside hot spring bathing with refined Hokkaido kaiseki cuisine just 45 minutes from central Sapporo. Its open-air baths overlook the Toyohira River gorge, offering a seasonal theater of autumn foliage and winter snow. This guide covers everything from the mineral composition of the waters to practical booking advice for first-time visitors.",
-      "link": "/onsen/jozankei_onsen_koyotei_en",
-      "body_chars": 9138,
-      "body_hash": "decae01e43f3cabd1843123a01a20b06025dbe1c"
-    },
-    {
       "id": "jozankei_onsen_kasho_gyoen_en",
       "lang": "en",
       "title": "Jozankei Onsen Kasho Gyoen: Riverside Ryokan Near Sapporo - OKOnsen",
@@ -479,42 +296,6 @@
       "link": "/onsen/jozankei_onsen_kasho_gyoen_en",
       "body_chars": 9893,
       "body_hash": "576fe512dc38b81823b6a7cde2dc8e2b2d9f66aa"
-    },
-    {
-      "id": "jozankei_onsen_hatago_sakura_en",
-      "lang": "en",
-      "title": "Jozankei Onsen Hatago Sakura: A Riverside Sanctuary in the Hokkaido Hills",
-      "lat": 42.9641,
-      "lng": 141.1612,
-      "categories": [
-        "Hokkaido Onsen",
-        "Ryokan Guide"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/jozankei_onsen_hatago_sakura.jpg",
-      "address": "Sapporo, Hokkaido",
-      "published": "2026-08-15",
-      "summary": "Tucked into the forested gorge of the Toyohira River just outside Sapporo, Hatago Sakura offers an intimate hot spring escape defined by mineral-rich waters and seasonal cherry blossoms. This guide explores its baths, cuisine, and architecture in depth. Discover why this small ryokan has become a favorite refuge for travelers seeking Hokkaido's wild beauty without leaving the city limits.",
-      "link": "/onsen/jozankei_onsen_hatago_sakura_en",
-      "body_chars": 8407,
-      "body_hash": "0be1eb682f8b089f304a405b1584af21c94b4932"
-    },
-    {
-      "id": "nyuto_onsen_tae-no-yu_en",
-      "lang": "en",
-      "title": "Tae-no-yu: Nyuto Onsen's Timeless Milky Bathhouse in Akita",
-      "lat": 39.8055,
-      "lng": 140.7955,
-      "categories": [
-        "Onsen",
-        "Ryokan"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/nyuto_onsen_tae-no-yu.jpg",
-      "address": "Semboku, Akita",
-      "published": "2026-08-11",
-      "summary": "Deep in the beech forests of Nyuto Onsen, Tae-no-yu remains one of Japan's last true thatched-roof bathhouses, unchanged in spirit for over three centuries. Its milky-white sulfur waters, wood-smoke-scented rooms, and rustic Kaiseki cuisine offer a rare, unfiltered encounter with old Tohoku. This is a guide for travelers who want the real, weathered version of a mountain onsen — not a polished imitation.",
-      "link": "/onsen/nyuto_onsen_tae-no-yu_en",
-      "body_chars": 8962,
-      "body_hash": "05f630b3d2e9aaee2c9e70fe15c9ddaeca438c0a"
     },
     {
       "id": "nyuto_onsen_magoroku_en",
@@ -554,25 +335,6 @@
       "body_hash": "59d48cf41ea35b7ecc5e91063fc6093b78a54214"
     },
     {
-      "id": "ginzan_onsen_kozankaku_ko",
-      "lang": "ko",
-      "title": "긴잔온센 코잔카쿠, 다이쇼 시대로 떠나는 은빛 여행",
-      "lat": 38.5725,
-      "lng": 140.5325,
-      "categories": [
-        "일본 온천",
-        "야마가타 여행",
-        "료칸 가이드"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_kozankaku.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-08-05",
-      "summary": "야마가타 오바나자와의 산골 마을 긴잔온센에 자리한 코잔카쿠는 다이쇼 시대의 낭만과 서양 골동품이 공존하는 독특한 료칸이다. 은빛 계곡물이 흐르는 옛 거리 한복판에서 가스등 불빛과 함께 즐기는 온천욕은 시간을 거슬러 오른 듯한 감동을 선사한다. 이 글에서는 코잔카쿠의 역사, 온천의 성분과 전망, 객실의 미학, 가이세키 요리, 그리고 주변 여행지까지 방문에 필요한 모든 정보를 담았다.",
-      "link": "/onsen/ginzan_onsen_kozankaku_ko",
-      "body_chars": 6133,
-      "body_hash": "7ba68cdd859c4cfffb126dc8fd975cfe16c37776"
-    },
-    {
       "id": "ginzan_onsen_yanadaya_en",
       "lang": "en",
       "title": "Ginzan Onsen Yanadaya: A Timeless Taisho-Era Retreat in Snow Country",
@@ -591,24 +353,6 @@
       "body_hash": "d2eb84ab9683d1bc0c18dc512702da1654f57c5b"
     },
     {
-      "id": "ginzan_onsen_showakan_en",
-      "lang": "en",
-      "title": "Ginzan Onsen Showakan: A Lantern-Lit Retreat into Yamagata's Taisho-Era Hot Spring Valley",
-      "lat": 38.5712,
-      "lng": 140.5312,
-      "categories": [
-        "Onsen Ryokan",
-        "Yamagata Hot Springs"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_showakan.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-07-31",
-      "summary": "Ginzan Onsen Showakan sits at the heart of a snowbound, gaslit ravine in Obanazawa, where wooden ryokan rise three and four stories above a narrow river gorge. This storied inn blends mineral-rich alkaline waters, Taisho-romantic architecture, and a kaiseki table built on Yamagata's mountain and river bounty. It remains one of the most photogenic and atmospheric onsen towns in Japan, especially when snow falls and the gas lamps flicker on at dusk.",
-      "link": "/onsen/ginzan_onsen_showakan_en",
-      "body_chars": 8167,
-      "body_hash": "14fc742fb90c3a1a13d14b5f77f9767799864f99"
-    },
-    {
       "id": "ginzan_onsen_senninkan_en",
       "lang": "en",
       "title": "Ginzan Onsen Senninkan: A Timeless Taisho-Era Retreat in Yamagata's Silver Valley",
@@ -625,24 +369,6 @@
       "link": "/onsen/ginzan_onsen_senninkan_en",
       "body_chars": 9057,
       "body_hash": "3641d052421185ed5392ab8977346f9633414a98"
-    },
-    {
-      "id": "ginzan_onsen_kozankaku_en",
-      "lang": "en",
-      "title": "Ginzan Onsen Kozankaku: A Taisho-Era Dream Beside the Ginzan River",
-      "lat": 38.5725,
-      "lng": 140.5325,
-      "categories": [
-        "Onsen Ryokan",
-        "Yamagata Travel"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_kozankaku.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-07-31",
-      "summary": "Kozankaku is a storied wooden ryokan perched along the gaslit Ginzan River, blending Taisho-era romance with warm mineral-rich baths. Guests fall asleep to the sound of rushing water and wake to breakfast trays laden with Yamagata's mountain harvest. It remains one of the most photogenic and atmospheric stays in the whole of Tohoku.",
-      "link": "/onsen/ginzan_onsen_kozankaku_en",
-      "body_chars": 8676,
-      "body_hash": "cfd5d4d99c21ac6c2b97b3b55c6aae30b3fea75f"
     },
     {
       "id": "takaragawa_onsen_ousenkaku_ko",
@@ -666,27 +392,6 @@
       "body_hash": "4376dbbaf134b98ef0746558d2a1f7f187107eb5"
     },
     {
-      "id": "takaragawa_onsen_ousenkaku_en",
-      "lang": "en",
-      "title": "Takaragawa Onsen Ousenkaku: Japan's Most Epic Outdoor Riverside Baths",
-      "lat": 36.8454,
-      "lng": 139.0485,
-      "categories": [
-        "Mixed Bathing",
-        "Great View",
-        "Riverside Bath",
-        "Historic Ryokan",
-        "Gunma"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/takaragawa_onsen_ousenkaku.jpg",
-      "address": "Minakami, Gunma",
-      "published": "2026-07-27",
-      "summary": "Takaragawa Onsen Ousenkaku in Gunma's Minakami gorge is home to some of Japan's largest and most celebrated outdoor mixed-gender baths. This guide covers its four riverside rotenburo, seasonal appeal, day-trip options, and how to reach this mountain retreat from Tokyo in just over two hours.",
-      "link": "/onsen/takaragawa_onsen_ousenkaku_en",
-      "body_chars": 10926,
-      "body_hash": "a2e2158370ff761a291920675956b04443760c6e"
-    },
-    {
       "id": "nyuto_onsen_tsurunoyu_ko",
       "lang": "ko",
       "title": "뉴토 온천 쓰루노유: 일본 최고의 역사 료칸 완벽 가이드",
@@ -706,27 +411,6 @@
       "link": "/onsen/nyuto_onsen_tsurunoyu_ko",
       "body_chars": 4930,
       "body_hash": "a1c153f89ebc8e4713302d2f360c37aeb8bbf38c"
-    },
-    {
-      "id": "nyuto_onsen_tsurunoyu_en",
-      "lang": "en",
-      "title": "Nyuto Onsen Tsurunoyu: Japan's Most Iconic Historic Ryokan Review",
-      "lat": 39.7997,
-      "lng": 140.7811,
-      "categories": [
-        "Private Bath",
-        "Great View",
-        "Historic Ryokan",
-        "Mixed Bathing",
-        "Tohoku"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/nyuto_onsen_tsurunoyu.jpg",
-      "address": "Semboku, Akita",
-      "published": "2026-07-27",
-      "summary": "Hidden deep in the Akita mountains, Tsurunoyu is Japan's most iconic Tohoku ryokan — a thatched Edo-period lodge with milky-white sulfurous baths and legendary mixed-gender outdoor pools. This guide covers everything from the spring water types and konyoku etiquette to access tips for navigating the remote mountain road.",
-      "link": "/onsen/nyuto_onsen_tsurunoyu_en",
-      "body_chars": 12158,
-      "body_hash": "dca70ed1570771864653d0ba45fac04606d6173a"
     },
     {
       "id": "jozankei_onsen_mori_no_uta_ko",
@@ -769,27 +453,6 @@
       "link": "/onsen/jozankei_onsen_mori_no_uta_en",
       "body_chars": 25559,
       "body_hash": "6b23971c61c8897fde1d111842b5ef671093cf8a"
-    },
-    {
-      "id": "hakone_gora_kadan_ko",
-      "lang": "ko",
-      "title": "하코네 고라 가단: 황실 정원 위의 일본 최고 럭셔리 료칸 완벽 가이드",
-      "lat": 35.2492,
-      "lng": 139.0465,
-      "categories": [
-        "고급 료칸",
-        "가족탕",
-        "절경",
-        "릴레&샤토",
-        "하코네"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/hakone_gora_kadan.jpg",
-      "address": "Hakone, Kanagawa",
-      "published": "2026-07-27",
-      "summary": "하코네 고라 가단은 쇼와 황족의 여름 별장 터에 조성된 릴레&샤토 회원 료칸으로, 전객실 전용 노천탕과 세계적으로 인정받은 가이세키 요리, 4계절 아름다운 다단식 정원이 일본 최고의 럭셔리 료칸 경험을 완성합니다.",
-      "link": "/onsen/hakone_gora_kadan_ko",
-      "body_chars": 5276,
-      "body_hash": "3c4e2d9043433b899c5b3a933d6655073511e6c3"
     },
     {
       "id": "hakone_gora_kadan_en",
@@ -853,27 +516,6 @@
       "link": "/onsen/ginzan_onsen_takimikan_en",
       "body_chars": 21091,
       "body_hash": "e84b51fd5f15ea1b7c3f82c9f24daae6e4ff2f66"
-    },
-    {
-      "id": "ginzan_onsen_notoya_ryokan_ko",
-      "lang": "ko",
-      "title": "시간이 멈춘 그림, 긴잔 온천 노토야 료칸: 시대를 초월한 휴식 가이드",
-      "lat": 38.5711,
-      "lng": 140.5311,
-      "categories": [
-        "럭셔리 료칸",
-        "온천 여행",
-        "일본 전통",
-        "미식 여행",
-        "역사적 건축물"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/ginzan_onsen_notoya_ryokan.jpg",
-      "address": "Obanazawa, Yamagata",
-      "published": "2026-07-27",
-      "summary": "야마가타현 깊은 산골에 자리한 긴잔 온천은 다이쇼 시대의 낭만이 고스란히 살아 숨 쉬는, 마치 시간 여행을 온 듯한 신비로운 마을입니다. 그 중심에 우뚝 선 노토야 료칸은 이 마을의 상징이자, 수 세기에 걸쳐 손님들을 따뜻하게 맞아온 역사 깊은 숙소입니다. 이곳은 단순한 료칸을 넘어, 일본 전통 건축의 아름다움과 최상급 온천수, 그리고 야마가타의 풍미를 담은 가이세키 요리를 통해 오감을 만족시키는 특별한 경험을 선사합니다.",
-      "link": "/onsen/ginzan_onsen_notoya_ryokan_ko",
-      "body_chars": 11721,
-      "body_hash": "836bd1d46608a360c23628d1ab4823a46d7af994"
     },
     {
       "id": "ginzan_onsen_notoya_ryokan_en",
@@ -1044,61 +686,6 @@
       "link": "/onsen/kurokawa_onsen_yumerindo_ko",
       "body_chars": 9051,
       "body_hash": "4964f5fe98f6ff30c039601f2c3dd20eca8a365d"
-    },
-    {
-      "id": "kurokawa_onsen_yumerindo_en",
-      "lang": "en",
-      "title": "Kurokawa Onsen Yumerindo: Your Gateway to Kumamoto's Ultimate Private Bath Luxury with Breathtaking Views",
-      "lat": 33.0818,
-      "lng": 131.1418,
-      "categories": [
-        "Private Bath",
-        "Great View",
-        "Luxury"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/kurokawa_onsen_yumerindo.jpg",
-      "address": "Minamioguni, Kumamoto",
-      "published": "2026-06-27",
-      "summary": "Escape to the serene heart of Kumamoto and discover Kurokawa Onsen Yumerindo, an exquisite ryokan offering unparalleled luxury and tranquility. Indulge in the therapeutic embrace of its private open-air baths, where the pristine waters meet breathtaking panoramic views of nature's majesty. This haven promises an unforgettable journey into traditional Japanese hospitality, enveloped by spectacular scenery and ultimate relaxation.",
-      "link": "/onsen/kurokawa_onsen_yumerindo_en",
-      "body_chars": 13805,
-      "body_hash": "7079addeefeeeee4113fd536688556c3026209f3"
-    },
-    {
-      "id": "kurokawa_onsen_noshiyu_ko",
-      "lang": "ko",
-      "title": "아소 숲속의 럭셔리 휴식처, 구로카와 온천 노시유: 최고급 가족탕과 절경이 선사하는 치유의 시간",
-      "lat": 33.0825,
-      "lng": 131.1411,
-      "categories": [
-        "고급 료칸",
-        "가족탕"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/kurokawa_onsen_noshiyu.jpg",
-      "address": "Minamioguni, Kumamoto",
-      "published": "2026-06-27",
-      "summary": "구로카와 온천 노시유는 아소산 자락의 울창한 숲 속에 자리한 최고급 료칸으로, 자연 속 진정한 휴식을 선사합니다. 프라이빗한 시간을 위한 개별 가족탕은 물론, 사계절 변하는 절경을 감상하며 온천욕을 즐길 수 있는 특별한 경험을 제공합니다. 섬세한 가이세키 요리와 전통의 미학이 깃든 공간에서 잊지 못할 추억을 만들어보세요.",
-      "link": "/onsen/kurokawa_onsen_noshiyu_ko",
-      "body_chars": 8116,
-      "body_hash": "c7f0fe8f6a9b01c6a0c64329d3fa7fe458d28a44"
-    },
-    {
-      "id": "kurokawa_onsen_noshiyu_en",
-      "lang": "en",
-      "title": "Escape to Serenity: Unveiling the Timeless Elegance and Secluded Luxury of Kurokawa Onsen Noshiyu – Your Ultimate Kumamoto Retreat",
-      "lat": 33.0825,
-      "lng": 131.1411,
-      "categories": [
-        "Luxury",
-        "Private Bath"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/kurokawa_onsen_noshiyu.jpg",
-      "address": "Minamioguni, Kumamoto",
-      "published": "2026-06-27",
-      "summary": "Nestled deep within the verdant embrace of Minamioguni, Kurokawa Onsen Noshiyu stands as an epitome of refined Japanese hospitality, offering an unparalleled escape into luxurious tranquility. This exquisite ryokan masterfully blends traditional aesthetics with modern comfort, providing guests an intimate journey into Japan's revered onsen culture. Boasting an array of exceptional private family baths, Noshiyu invites you to immerse yourself in therapeutic waters while surrounded by breathtaking natural beauty, ensuring a deeply personal and unforgettable retreat.",
-      "link": "/onsen/kurokawa_onsen_noshiyu_en",
-      "body_chars": 13802,
-      "body_hash": "9057c890a08ca103adf2c5292ec3c6b1169f20e4"
     },
     {
       "id": "kinosaki_onsen_tokiwa_ko",
@@ -1274,27 +861,6 @@
       "link": "/onsen/kurokawa_onsen_oku_no_yu_ko",
       "body_chars": 8474,
       "body_hash": "d950813d5be48bdaf0c817b885255e943bb6c6a8"
-    },
-    {
-      "id": "kurokawa_onsen_oku_no_yu_en",
-      "lang": "en",
-      "title": "Oku no Yu Kurokawa Onsen: A Deep Dive into Kumamoto's Hidden Gem",
-      "lat": 33.0799,
-      "lng": 131.1455,
-      "categories": [
-        "Onsen",
-        "Ryokan",
-        "Kurokawa Onsen",
-        "Kumamoto",
-        "Luxury Travel"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/kurokawa_onsen_oku_no_yu.jpg",
-      "address": "6593 Manganji, Minamioguni, Aso District, Kumamoto 869-2402, Japan",
-      "published": "2026-04-16",
-      "summary": "Nestled in the heart of Kurokawa Onsen, Oku no Yu Ryokan offers an authentic and luxurious escape steeped in Japanese tradition. Experience the healing waters of its diverse onsen, indulge in exquisite Kaiseki cuisine, and immerse yourself in the serene beauty of the surrounding landscape. Discover why Oku no Yu is more than just a ryokan; it's a journey into the soul of Japan.",
-      "link": "/onsen/kurokawa_onsen_oku_no_yu_en",
-      "body_chars": 18504,
-      "body_hash": "aba1456dd6194fdf381c056096beeac083b8fb7c"
     },
     {
       "id": "kurokawa_onsen_fujiya_en",
@@ -1619,24 +1185,6 @@
       "body_hash": "47a7fa497e39ab502bc8cdd2cea24d5e406396d9"
     },
     {
-      "id": "beppu_showaen_en",
-      "lang": "en",
-      "title": "Beppu Showaen: Luxury Ryokan with Private Onsen",
-      "lat": 33.2844,
-      "lng": 131.4788,
-      "categories": [
-        "Private Bath",
-        "Luxury"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/beppu_showaen.jpg",
-      "address": "Beppu, Oita",
-      "published": "2026-04-12",
-      "summary": "Escape to Beppu Showaen, an exquisite luxury ryokan in Japan's onsen heartland, offering unparalleled serenity and exclusive private baths for an intimate escape. Indulge in sublime comfort amidst traditional Japanese elegance, where every detail caters to your utmost relaxation and rejuvenation. Experience world-class hospitality and a deep connection to Beppu's rich hot spring heritage in this tranquil haven.",
-      "link": "/onsen/beppu_showaen_en",
-      "body_chars": 12740,
-      "body_hash": "819033106b9aef8236755d23892fc7e9a0d0ed8e"
-    },
-    {
       "id": "beppu_daiiti_hotel_en",
       "lang": "en",
       "title": "Beppu Daiiti Hotel: A Sanctuary of Private Onsen in Oita's Hot Spring Heart",
@@ -1877,25 +1425,6 @@
       "body_hash": "b99cbf2e3913a4de2268c83b07cf9dadd0bf28e6"
     },
     {
-      "id": "yufuin_bettei_itsuki_en",
-      "lang": "en",
-      "title": "Yufuin Bettei Itsuki: An Exclusive Haven of Luxury, Private Baths, and Breathtaking Views in Japan's Most Serene Onsen Town",
-      "lat": 33.2677,
-      "lng": 131.3588,
-      "categories": [
-        "Luxury",
-        "Private Bath",
-        "Great View"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/yufuin_bettei_itsuki.jpg",
-      "address": "Yufuin, Oita",
-      "published": "2026-04-03",
-      "summary": "Discover Yufuin Bettei Itsuki, a pinnacle of luxury and serenity nestled in the heart of Oita's picturesque Yufuin. This exquisite ryokan promises an unparalleled escape, offering private onsen experiences and gourmet kaiseki amidst stunning natural beauty. Immerse yourself in refined Japanese hospitality, where every detail is curated for an unforgettable, rejuvenating journey.",
-      "link": "/onsen/yufuin_bettei_itsuki_en",
-      "body_chars": 16187,
-      "body_hash": "80adfe3b94022b3f2bb33fc0c9fc36b58b923a9e"
-    },
-    {
       "id": "yufuin_sansou_waremokou_ko",
       "lang": "ko",
       "title": "유후인 산소 와레모코우: 전 객실 노천탕 프라이빗 료칸 추천 - OKOnsen",
@@ -2044,25 +1573,6 @@
       "link": "/onsen/hakone_pax_yoshino_ko",
       "body_chars": 7317,
       "body_hash": "940786975ba995d301bea025fb102bd28138a7c5"
-    },
-    {
-      "id": "hakone_pax_yoshino_en",
-      "lang": "en",
-      "title": "Hakone Pax Yoshino: A Secluded Onsen Sanctuary with Panoramic Views",
-      "lat": 35.2299,
-      "lng": 139.0965,
-      "categories": [
-        "Private Bath",
-        "Great View",
-        "Luxury"
-      ],
-      "thumbnail": "https://storage.googleapis.com/ok-project-assets/okonsen/hakone_pax_yoshino.jpg",
-      "address": "Hakone, Kanagawa",
-      "published": "2026-03-24",
-      "summary": "Discover Hakone Pax Yoshino, an exquisite premium ryokan in the heart of Hakone, renowned for its luxurious private onsen baths and breathtaking mountain and river vistas. Experience refined Japanese hospitality, exceptional kaiseki dining, and the rejuvenating power of mineral-rich spring waters in a serene, exclusive setting.",
-      "link": "/onsen/hakone_pax_yoshino_en",
-      "body_chars": 13194,
-      "body_hash": "12d296327092aca65411a561fc55d75369acce21"
     }
   ]
 }
