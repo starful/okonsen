@@ -5,7 +5,7 @@ from __future__ import annotations
 import os
 from urllib.parse import quote
 
-from flask import Flask, redirect, request
+from flask import Flask, Response, redirect, request
 
 try:
     from .config import CONTENT_DIR, GUIDE_DIR, SITE_URL
@@ -59,7 +59,6 @@ CONTENT_GONE_REDIRECTS = {
     "/guide/ryokan_kaiseki_experience_en": "/guide/ryokan_kaiseki_experience_ko",
     "/guide/beppu_eight_hells_tour_en": "/guide/beppu_hell_tour_guide_en",
     "/guide/beppu_eight_hells_tour_ko": "/guide/beppu_hell_tour_guide_ko",
-    "/onsen/beppu_showaen_ko": "/onsen/beppu_showaen_en",
     "/onsen/kinosaki_onsen_mikuniya_ko": "/onsen/kinosaki_onsen_mikuniya_en",
     "/onsen/kurokawa_onsen_gosho_gekkoju_ko": "/onsen/kurokawa_onsen_gosho_gekkoju_en",
     "/onsen/kurokawa_onsen_nanjoen_ko": "/onsen/kurokawa_onsen_nanjoen_en",
@@ -140,10 +139,70 @@ GSC_404_REDIRECTS = {
 # Union used by middleware + sitemap exclusion.
 SEO_REDIRECTS = {**CONTENT_GONE_REDIRECTS, **GSC_404_REDIRECTS}
 
+# Low-value pages removed 2026-12 (no index, <10 impressions in 6 months, or off-topic).
+# Answer 410 Gone so Google drops them faster than a 404.
+CONTENT_GONE_410 = frozenset({
+    "/guide/beppu_kurokawa_onsen_course_ko",
+    "/guide/budget_onsen_hacks_en",
+    "/guide/budget_onsen_hacks_ko",
+    "/guide/couple_romantic_ryokan_en",
+    "/guide/family_friendly_onsens_ko",
+    "/guide/gero_onsen_beauty_water_ko",
+    "/guide/guide_expand_007_en",
+    "/guide/guide_expand_007_ko",
+    "/guide/guide_expand_008_en",
+    "/guide/guide_expand_008_ko",
+    "/guide/guide_expand_009_en",
+    "/guide/guide_expand_009_ko",
+    "/guide/history_of_onsen_culture_en",
+    "/guide/jozankei_sapporo_access_en",
+    "/guide/jozankei_sapporo_access_ko",
+    "/guide/luxury_ryokan_stay_tips_en",
+    "/guide/mixed_gender_bathing_konjoku_en",
+    "/guide/mixed_gender_bathing_konjoku_ko",
+    "/guide/monkey-onsen-japan_en",
+    "/guide/onsen_medical_benefits_en",
+    "/guide/onsen_water_types_en",
+    "/guide/onsen_water_types_ko",
+    "/guide/ryokan_en",
+    "/guide/solo_travel_onsen_en",
+    "/guide/tokyo-day-trip-onsen_en",
+    "/guide/winter-onsen-packing_en",
+    "/onsen/arima_onsen_negiya_ryofukaku_en",
+    "/onsen/beppu_showaen_en",
+    "/onsen/beppu_showaen_ko",
+    "/onsen/ginzan_onsen_izu_no_hana_ko",
+    "/onsen/ginzan_onsen_kozankaku_en",
+    "/onsen/ginzan_onsen_kozankaku_ko",
+    "/onsen/ginzan_onsen_notoya_ryokan_ko",
+    "/onsen/ginzan_onsen_showakan_en",
+    "/onsen/ginzan_onsen_showakan_ko",
+    "/onsen/hakone_gora_kadan_ko",
+    "/onsen/hakone_pax_yoshino_en",
+    "/onsen/jozankei_onsen_chalet_ivy_jozankei_en",
+    "/onsen/jozankei_onsen_chalet_ivy_jozankei_ko",
+    "/onsen/jozankei_onsen_grand_blissen_hotel_en",
+    "/onsen/jozankei_onsen_hatago_sakura_en",
+    "/onsen/jozankei_onsen_koyotei_en",
+    "/onsen/jozankei_onsen_nukumorino_yado_furukawa_en",
+    "/onsen/jozankei_onsen_suizantei_en",
+    "/onsen/kurokawa_onsen_noshiyu_en",
+    "/onsen/kurokawa_onsen_noshiyu_ko",
+    "/onsen/kurokawa_onsen_oku_no_yu_en",
+    "/onsen/kurokawa_onsen_yumerindo_en",
+    "/onsen/noboribetsu_onsen_adzuma_en",
+    "/onsen/nyuto_onsen_kuroyu_en",
+    "/onsen/nyuto_onsen_tae-no-yu_en",
+    "/onsen/nyuto_onsen_tsurunoyu_en",
+    "/onsen/takaragawa_onsen_ousenkaku_en",
+    "/onsen/yufuin_bettei_itsuki_en",
+})
+
+
 
 def is_indexable_path(path: str) -> bool:
-    """True when path is not a permanent SEO redirect source."""
-    return path not in SEO_REDIRECTS
+    """True when path is neither a permanent SEO redirect source nor gone (410)."""
+    return path not in SEO_REDIRECTS and path not in CONTENT_GONE_410
 
 
 # Thin-content floor for the sitemap-longtail generator (GSC "Crawled - currently
@@ -250,6 +309,8 @@ def register_seo_middleware(app: Flask) -> None:
 
         # Prefer explicit SEO maps before slash-normalization (/onsen/ etc.).
         for candidate in dict.fromkeys((p, p.rstrip("/") if p != "/" else p)):
+            if candidate in CONTENT_GONE_410:
+                return Response("Gone", status=410, mimetype="text/plain")
             gone_target = SEO_REDIRECTS.get(candidate)
             if gone_target:
                 return redirect(gone_target, code=301)

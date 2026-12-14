@@ -61,3 +61,47 @@ def test_dedupe_longtail_drops_thin_and_duplicate_bodies():
     ]
     kept = dedupe_longtail(items, kind="onsen")
     assert [i["id"] for i in kept] == ["a", "d"]
+
+
+def test_removed_pages_return_410(client):
+    from seo import CONTENT_GONE_410
+
+    for path in (
+        "/guide/guide_expand_008_ko",
+        "/guide/onsen_water_types_ko",
+        "/onsen/beppu_showaen_ko",
+        "/onsen/hakone_gora_kadan_ko",
+    ):
+        assert path in CONTENT_GONE_410
+        assert client.get(path).status_code == 410
+        assert client.get(path + "?lang=ko").status_code == 410
+
+
+def test_removed_pages_have_no_content_file():
+    from seo import CONTENT_GONE_410
+
+    for path in CONTENT_GONE_410:
+        kind, slug = path.strip("/").split("/", 1)
+        folder = ROOT / "app" / "content" / ("guides" if kind == "guide" else "")
+        assert not (folder / f"{slug}.md").exists(), path
+
+
+def test_removed_pages_not_in_sitemaps():
+    from seo import CONTENT_GONE_410
+
+    xml = "".join(
+        (ROOT / "app" / "static" / name).read_text(encoding="utf-8")
+        for name in ("sitemap-core.xml", "sitemap-longtail.xml")
+    )
+    for path in CONTENT_GONE_410:
+        assert f"https://okonsen.net{path}<" not in xml, path
+
+
+def test_remaining_pages_do_not_link_to_removed_pages():
+    from seo import CONTENT_GONE_410
+
+    text = "".join(
+        p.read_text(encoding="utf-8") for p in (ROOT / "app" / "content").rglob("*.md")
+    )
+    for path in CONTENT_GONE_410:
+        assert f"]({path})" not in text, path

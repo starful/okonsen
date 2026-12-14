@@ -34,7 +34,7 @@ Free Pass·로망스카 기본은 [당일 가이드 Free Pass 안내](/guide/hak
 ### 고라
 
 *   **[호텔 인디고 하코네 고라](/onsen/hotel_indigo_hakone_gora_ko)** — 모던 럭셔리, 프라이빗 온천·산 뷰. 전통 료칸보다 호텔 감성.
-*   **[하코네 고라 가단](/onsen/hakone_gora_kadan_ko)** — 황실 별장 터·정원·최고급 가이세키. 기념일·스페셜용. 성수기 조기 마감.
+*   **[하코네 고라 가단](/onsen/hakone_gora_kadan_en)** — 황실 별장 터·정원·최고급 가이세키. 기념일·스페셜용. 성수기 조기 마감.
 
 ### 아시노코
 

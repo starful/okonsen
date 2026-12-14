@@ -74,7 +74,7 @@ seo_description: 신주쿠→유모토 소요·요금감, Hakone Free Pass, 하�
 고라·호수 쪽 숙박을 다음으로 미룰 때:
 
 *   [호텔 인디고 하코네 고라](/onsen/hotel_indigo_hakone_gora_ko)
-*   [하코네 고라 가단](/onsen/hakone_gora_kadan_ko)
+*   [하코네 고라 가단](/onsen/hakone_gora_kadan_en)
 *   [더 프린스 하코네 아시노코](/onsen/the_prince_hakone_lake_ashinoko_ko)
 
 ## 당일 타임테이블 예시

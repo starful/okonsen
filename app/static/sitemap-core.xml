@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://okonsen.net/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://okonsen.net/?lang=ko</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://okonsen.net/guides</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://okonsen.net/guides?lang=ko</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -43,21 +43,6 @@
   <url>
     <loc>https://okonsen.net/onsen/yufuin_onsen_yufuin-so_ko</loc>
     <lastmod>2026-04-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/noboribetsu_onsen_adzuma_en</loc>
-    <lastmod>2026-10-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_suizantei_en</loc>
-    <lastmod>2026-10-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_nukumorino_yado_furukawa_en</loc>
-    <lastmod>2026-10-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -121,32 +106,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_chalet_ivy_jozankei_ko</loc>
-    <lastmod>2026-09-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_showakan_ko</loc>
-    <lastmod>2026-09-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/nyuto_onsen_kuroyu_en</loc>
-    <lastmod>2026-08-31</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/nyuto_onsen_ganiba_en</loc>
-    <lastmod>2026-08-31</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_grand_blissen_hotel_en</loc>
-    <lastmod>2026-08-31</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_izu_no_hana_ko</loc>
     <lastmod>2026-08-31</lastmod>
     <priority>0.8</priority>
   </url>
@@ -156,33 +116,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_chalet_ivy_jozankei_en</loc>
-    <lastmod>2026-08-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/nyuto_onsen_tae-no-yu_ko</loc>
     <lastmod>2026-08-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_koyotei_en</loc>
-    <lastmod>2026-08-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/jozankei_onsen_kasho_gyoen_en</loc>
     <lastmod>2026-08-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/jozankei_onsen_hatago_sakura_en</loc>
-    <lastmod>2026-08-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/nyuto_onsen_tae-no-yu_en</loc>
-    <lastmod>2026-08-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -196,17 +136,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_kozankaku_ko</loc>
-    <lastmod>2026-08-05</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/ginzan_onsen_yanadaya_en</loc>
-    <lastmod>2026-07-31</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_showakan_en</loc>
     <lastmod>2026-07-31</lastmod>
     <priority>0.8</priority>
   </url>
@@ -216,27 +146,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_kozankaku_en</loc>
-    <lastmod>2026-07-31</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/takaragawa_onsen_ousenkaku_ko</loc>
     <lastmod>2026-07-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/takaragawa_onsen_ousenkaku_en</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/nyuto_onsen_tsurunoyu_ko</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/nyuto_onsen_tsurunoyu_en</loc>
     <lastmod>2026-07-27</lastmod>
     <priority>0.8</priority>
   </url>
@@ -247,11 +162,6 @@
   </url>
   <url>
     <loc>https://okonsen.net/onsen/jozankei_onsen_mori_no_uta_en</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/hakone_gora_kadan_ko</loc>
     <lastmod>2026-07-27</lastmod>
     <priority>0.8</priority>
   </url>
@@ -267,11 +177,6 @@
   </url>
   <url>
     <loc>https://okonsen.net/onsen/ginzan_onsen_takimikan_en</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/ginzan_onsen_notoya_ryokan_ko</loc>
     <lastmod>2026-07-27</lastmod>
     <priority>0.8</priority>
   </url>
@@ -312,21 +217,6 @@
   </url>
   <url>
     <loc>https://okonsen.net/onsen/kurokawa_onsen_yumerindo_ko</loc>
-    <lastmod>2026-06-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/kurokawa_onsen_yumerindo_en</loc>
-    <lastmod>2026-06-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/kurokawa_onsen_noshiyu_ko</loc>
-    <lastmod>2026-06-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/kurokawa_onsen_noshiyu_en</loc>
     <lastmod>2026-06-27</lastmod>
     <priority>0.8</priority>
   </url>
@@ -372,11 +262,6 @@
   </url>
   <url>
     <loc>https://okonsen.net/onsen/kurokawa_onsen_oku_no_yu_ko</loc>
-    <lastmod>2026-04-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://okonsen.net/onsen/kurokawa_onsen_oku_no_yu_en</loc>
     <lastmod>2026-04-16</lastmod>
     <priority>0.8</priority>
   </url>
@@ -456,11 +341,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://okonsen.net/onsen/beppu_showaen_en</loc>
-    <lastmod>2026-04-12</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://okonsen.net/onsen/beppu_daiiti_hotel_en</loc>
     <lastmod>2026-04-12</lastmod>
     <priority>0.8</priority>
@@ -468,6 +348,86 @@
   <url>
     <loc>https://okonsen.net/onsen/amane_resort_seikai_en</loc>
     <lastmod>2026-04-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yubatake_souan_en</loc>
+    <lastmod>2026-04-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/kusatsu_onsen_tokinoniwa_en</loc>
+    <lastmod>2026-04-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/kusatsu_onsen_konoha_ko</loc>
+    <lastmod>2026-04-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/kusatsu_onsen_hotel_village_en</loc>
+    <lastmod>2026-04-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/kusatsu_onsen_daitokan_ko</loc>
+    <lastmod>2026-04-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_ryokan_seikoen_ko</loc>
+    <lastmod>2026-04-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_ryokan_seikoen_en</loc>
+    <lastmod>2026-04-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_hotel_shumeikan_en</loc>
+    <lastmod>2026-04-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_bettei_itsuki_ko</loc>
+    <lastmod>2026-04-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_sansou_waremokou_ko</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/yufuin_baien_ko</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/matsuzakaya_honten_ko</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/matsuzakaya_honten_en</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/hotel_indigo_hakone_gora_en</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/hakone_suimeisou_ko</loc>
+    <lastmod>2026-03-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://okonsen.net/onsen/hakone_pax_yoshino_ko</loc>
+    <lastmod>2026-03-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
