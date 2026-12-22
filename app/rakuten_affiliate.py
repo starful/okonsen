@@ -11,6 +11,10 @@ RAKUTEN_HGC = os.getenv(
 )
 _RAKUTEN_UT = "eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 
+# Rakuten 計測ID (max 20 per account, registered at affiliate.rakuten.co.jp/user/sites):
+# orders in the 注文明細 report are listed by this ID, so we can see which page sold.
+MID_DEFAULT = "onetc"
+
 DEFAULT_REGION = "kusatsu"
 
 REGION_PREFIXES: tuple[str, ...] = (
@@ -89,10 +93,32 @@ def _travel_search_raw(keyword: str) -> str:
     )
 
 
-def _affiliate_wrap(destination_url: str) -> str:
+def _strip_lang_suffix(slug: str) -> str:
+    base = (slug or "").strip().lower()
+    if base.endswith("_en") or base.endswith("_ko"):
+        base = base.rsplit("_", 1)[0]
+    return base
+
+
+def measurement_id_for(slug: str) -> str:
+    base = _strip_lang_suffix(slug)
+    if base == "private_bath_kashikiri":
+        return "onprivate"
+    if base == "yufuin_onsen_yufuin-so":
+        return "onyufuin"
+    if "kashikiri" in base:
+        return "onkashikiri"
+    if "tattoo" in base:
+        return "ontattoo"
+    if "hakone" in base:
+        return "onhakone"
+    return MID_DEFAULT
+
+
+def _affiliate_wrap(destination_url: str, slug: str = "") -> str:
     pc = quote(destination_url, safe="")
     return (
-        f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_HGC}/"
+        f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_HGC}/_RT{measurement_id_for(slug)}"
         f"?pc={pc}&link_type=text&ut={_RAKUTEN_UT}"
     )
 
@@ -117,13 +143,6 @@ REGION_LABELS: dict[str, tuple[str, str]] = {
 }
 
 
-def _strip_lang_suffix(slug: str) -> str:
-    base = (slug or "").strip().lower()
-    if base.endswith("_en") or base.endswith("_ko"):
-        base = base.rsplit("_", 1)[0]
-    return base
-
-
 def resolve_travel_intent(slug: str) -> str:
     """day_trip guides → daybath search; otherwise lodging/ryokan search."""
     base = _strip_lang_suffix(slug)
@@ -143,7 +162,7 @@ def rakuten_url_for(slug: str) -> str:
     intent = resolve_travel_intent(slug)
     kws = _REGION_STAY_KEYWORDS.get(region, _REGION_STAY_KEYWORDS[DEFAULT_REGION])
     keyword = kws.get(intent) or kws["stay"]
-    return _affiliate_wrap(_travel_search_raw(keyword))
+    return _affiliate_wrap(_travel_search_raw(keyword), slug)
 
 
 def resolve_region_from_slug(slug: str) -> str:

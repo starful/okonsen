@@ -67,3 +67,18 @@ def test_unmapped_famous_onsens_do_not_fall_back_to_kusatsu():
 def test_generic_guides_still_default_to_kusatsu():
     assert resolve_region_from_slug("onsen_etiquette_guide_en") == "kusatsu"
     assert "草津" in _search_keyword(rakuten_url_for("onsen_etiquette_guide_en"))
+
+
+def test_measurement_id_per_page():
+    cases = {
+        "private_bath_kashikiri_en": "onprivate",
+        "yufuin_onsen_yufuin-so_ko": "onyufuin",
+        "kashikiri-buro_en": "onkashikiri",
+        "tattoo_friendly_onsen_list_en": "ontattoo",
+        "hakone_day_trip_guide_ko": "onhakone",
+        "kurokawa_onsen_nanjoen_en": "onetc",
+    }
+    for slug, mid in cases.items():
+        url = rakuten_url_for(slug)
+        assert urlparse(url).path.endswith(f"/_RT{mid}"), (slug, url)
+        assert "kw.travel.rakuten.co.jp" in unquote(url)
