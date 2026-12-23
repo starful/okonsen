@@ -71,14 +71,14 @@ def test_generic_guides_still_default_to_kusatsu():
 
 def test_measurement_id_per_page():
     cases = {
-        "private_bath_kashikiri_en": "onprivate",
-        "yufuin_onsen_yufuin-so_ko": "onyufuin",
-        "kashikiri-buro_en": "onkashikiri",
-        "tattoo_friendly_onsen_list_en": "ontattoo",
-        "hakone_day_trip_guide_ko": "onhakone",
-        "kurokawa_onsen_nanjoen_en": "onetc",
+        "private_bath_kashikiri_en": "170760",
+        "yufuin_onsen_yufuin-so_ko": "170761",
+        "kashikiri-buro_en": "170762",
+        "tattoo_friendly_onsen_list_en": "170763",
+        "hakone_day_trip_guide_ko": "170764",
+        "kurokawa_onsen_nanjoen_en": "170765",
     }
     for slug, mid in cases.items():
         url = rakuten_url_for(slug)
-        assert urlparse(url).path.endswith(f"/_RT{mid}"), (slug, url)
+        assert urlparse(url).path.endswith(f"/_RTLink{mid}"), (slug, url)
         assert "kw.travel.rakuten.co.jp" in unquote(url)

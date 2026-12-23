@@ -13,7 +13,8 @@ _RAKUTEN_UT = "eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 
 # Rakuten 計測ID (max 20 per account, registered at affiliate.rakuten.co.jp/user/sites):
 # orders in the 注文明細 report are listed by this ID, so we can see which page sold.
-MID_DEFAULT = "onetc"
+# Links carry Rakuten's number for the ID (/_RTLink<number>), not its name.
+MID_DEFAULT = "170765"  # onetc
 
 DEFAULT_REGION = "kusatsu"
 
@@ -103,22 +104,22 @@ def _strip_lang_suffix(slug: str) -> str:
 def measurement_id_for(slug: str) -> str:
     base = _strip_lang_suffix(slug)
     if base == "private_bath_kashikiri":
-        return "onprivate"
+        return "170760"  # onprivate
     if base == "yufuin_onsen_yufuin-so":
-        return "onyufuin"
+        return "170761"  # onyufuin
     if "kashikiri" in base:
-        return "onkashikiri"
+        return "170762"  # onkashikiri
     if "tattoo" in base:
-        return "ontattoo"
+        return "170763"  # ontattoo
     if "hakone" in base:
-        return "onhakone"
+        return "170764"  # onhakone
     return MID_DEFAULT
 
 
 def _affiliate_wrap(destination_url: str, slug: str = "") -> str:
     pc = quote(destination_url, safe="")
     return (
-        f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_HGC}/_RT{measurement_id_for(slug)}"
+        f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_HGC}/_RTLink{measurement_id_for(slug)}"
         f"?pc={pc}&link_type=text&ut={_RAKUTEN_UT}"
     )
 
