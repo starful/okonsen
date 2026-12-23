@@ -64,9 +64,31 @@ def test_unmapped_famous_onsens_do_not_fall_back_to_kusatsu():
         assert "草津" not in keyword, (slug, keyword)
 
 
-def test_generic_guides_still_default_to_kusatsu():
-    assert resolve_region_from_slug("onsen_etiquette_guide_en") == "kusatsu"
-    assert "草津" in _search_keyword(rakuten_url_for("onsen_etiquette_guide_en"))
+def test_guides_without_a_region_search_all_of_japan():
+    cases = {
+        "onsen_etiquette_guide_en": "温泉旅館",
+        "kashikiri-buro_ko": "貸切風呂 温泉旅館",
+        "day-trip-family-onsen-reservations_en": "日帰り温泉",
+    }
+    for slug, keyword in cases.items():
+        assert resolve_region_from_slug(slug) == "japan", slug
+        assert _search_keyword(rakuten_url_for(slug)) == keyword, slug
+    for lang, label in (("en", "Japan"), ("ko", "일본")):
+        ctx = rakuten_context(f"kashikiri-buro_{lang}", lang=lang)
+        assert label in ctx["rakuten_button_label"]
+        assert "Kusatsu" not in str(ctx) and "쿠사츠" not in str(ctx)
+
+
+def test_region_names_are_found_in_hyphenated_and_new_names():
+    cases = {
+        "the-prince-hakone-lake-ashinoko_en": "hakone",
+        "tsurunoyu-nyuto-comparison_ko": "nyuto",
+        "noboribetsu_hell_valley_en": "noboribetsu",
+        "dogo_onsen_studio_ghibli_ko": "dogo",
+        "gero_onsen_beauty_water_en": "gero",
+    }
+    for slug, region in cases.items():
+        assert resolve_region_from_slug(slug) == region, slug
 
 
 def test_measurement_id_per_page():
