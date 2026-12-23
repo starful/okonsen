@@ -9,6 +9,7 @@ load_dotenv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 SITE_URL = os.environ.get("SITE_URL", "https://okonsen.net").rstrip("/")
 GCS_ASSET_PREFIX = "okonsen"
 FAMILY_SITE_ID = "okonsen"
+AGODA_SITE_CID = "1969838"  # Agoda Partners ID of this site
 
 GOOGLE_MAPS_API_KEY = (
     os.environ.get("GOOGLE_MAPS_API_KEY")
