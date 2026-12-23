@@ -807,3 +807,8 @@ body.compare-bar-active { padding-bottom: 90px; }
         max-width: none;
     }
 }
+
+/* Place video (shown when the page has a youtube_id) */
+.detail-video { margin: 0 0 24px; }
+.detail-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: #000; }
+.detail-video figcaption { margin-top: 8px; font-size: 0.9rem; }
