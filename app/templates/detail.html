@@ -328,6 +328,18 @@
             {% include 'partials/booking_box.html' %}
             {% endwith %}
 
+            {% if post.youtube_id %}
+            <figure class="detail-video">
+                <iframe src="https://www.youtube-nocookie.com/embed/{{ post.youtube_id }}"
+                        title="{% if post.lang == 'ko' %}{{ post.title }} 영상{% else %}{{ post.title }} on YouTube{% endif %}"
+                        loading="lazy"
+                        allow="encrypted-media; fullscreen; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                <figcaption><a href="https://www.youtube.com/watch?v={{ post.youtube_id }}" target="_blank" rel="noopener noreferrer nofollow">{% if post.lang == 'ko' %}YouTube에서 열기 ↗{% else %}Open on YouTube ↗{% endif %}</a></figcaption>
+            </figure>
+            {% endif %}
+
             <!-- 대표 이미지 (GCS 주소) -->
             <img src="{{ post.thumbnail }}" 
                  class="detail-main-img" 

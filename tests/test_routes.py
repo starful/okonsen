@@ -137,3 +137,15 @@ def test_ads_txt(client):
     assert r.status_code == 200
     text = r.data.decode("utf-8")
     assert "google.com, pub-8780435268193938, DIRECT, f08c47fec0942fa0" in text
+
+
+def test_video_shows_only_when_the_page_has_one(client, tmp_path, monkeypatch):
+    view = sys.modules[flask_app.view_functions["onsen.onsen_detail"].__module__]
+    source = Path(view.CONTENT_DIR) / "amane_resort_seikai_en.md"
+    text = source.read_text(encoding="utf-8")
+    monkeypatch.setattr(view, "CONTENT_DIR", str(tmp_path))
+    page = tmp_path / "amane_resort_seikai_en.md"
+    page.write_text(text, encoding="utf-8")
+    assert b"youtube-nocookie" not in client.get("/onsen/amane_resort_seikai_en").data
+    page.write_text(text.replace("---\n", "---\nyoutube_id: abcdefghijk\n", 1), encoding="utf-8")
+    assert b"youtube-nocookie.com/embed/abcdefghijk" in client.get("/onsen/amane_resort_seikai_en").data
