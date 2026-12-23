@@ -16,7 +16,8 @@ _RAKUTEN_UT = "eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 # Links carry Rakuten's number for the ID (/_RTLink<number>), not its name.
 MID_DEFAULT = "170765"  # onetc
 
-DEFAULT_REGION = "kusatsu"
+# A page whose name carries no region searches all of Japan.
+DEFAULT_REGION = "japan"
 
 REGION_PREFIXES: tuple[str, ...] = (
     "kurokawa",
@@ -30,6 +31,9 @@ REGION_PREFIXES: tuple[str, ...] = (
     "ginzan",
     "jozankei",
     "takaragawa",
+    "noboribetsu",
+    "dogo",
+    "gero",
 )
 
 SLUG_ALIASES: dict[str, str] = {
@@ -39,6 +43,23 @@ SLUG_ALIASES: dict[str, str] = {
 }
 
 _REGION_STAY_KEYWORDS: dict[str, dict[str, str]] = {
+    "japan": {
+        "stay": "温泉旅館",
+        "daybath": "日帰り温泉",
+        "private": "貸切風呂 温泉旅館",
+    },
+    "noboribetsu": {
+        "stay": "登別温泉 宿",
+        "daybath": "登別温泉 日帰り",
+    },
+    "dogo": {
+        "stay": "道後温泉 宿",
+        "daybath": "道後温泉 日帰り",
+    },
+    "gero": {
+        "stay": "下呂温泉 宿",
+        "daybath": "下呂温泉 日帰り",
+    },
     "kusatsu": {
         "stay": "草津温泉 宿",
         "daybath": "草津 日帰り入浴",
@@ -130,6 +151,10 @@ REGION_URLS: dict[str, str] = {
 }
 
 REGION_LABELS: dict[str, tuple[str, str]] = {
+    "japan": ("Japan", "일본 전국"),
+    "noboribetsu": ("Noboribetsu", "노보리베쓰"),
+    "dogo": ("Dogo", "도고"),
+    "gero": ("Gero", "게로"),
     "kusatsu": ("Kusatsu", "쿠사츠"),
     "hakone": ("Hakone", "하코네"),
     "kurokawa": ("Kurokawa", "구로카와"),
@@ -146,7 +171,7 @@ REGION_LABELS: dict[str, tuple[str, str]] = {
 
 def resolve_travel_intent(slug: str) -> str:
     """day_trip guides → daybath search; otherwise lodging/ryokan search."""
-    base = _strip_lang_suffix(slug)
+    base = _strip_lang_suffix(slug).replace("-", "_")
     if (
         "day_trip" in base
         or "daytrip" in base
@@ -162,13 +187,15 @@ def rakuten_url_for(slug: str) -> str:
     region = resolve_region_from_slug(slug)
     intent = resolve_travel_intent(slug)
     kws = _REGION_STAY_KEYWORDS.get(region, _REGION_STAY_KEYWORDS[DEFAULT_REGION])
+    if intent == "stay" and "kashikiri" in _strip_lang_suffix(slug) and "private" in kws:
+        intent = "private"
     keyword = kws.get(intent) or kws["stay"]
     return _affiliate_wrap(_travel_search_raw(keyword), slug)
 
 
 def resolve_region_from_slug(slug: str) -> str:
     """Map onsen/guide slug to a travel search region key."""
-    base = _strip_lang_suffix(slug)
+    base = _strip_lang_suffix(slug).replace("-", "_")
     parts = base.split("_")
 
     for alias, region in SLUG_ALIASES.items():
@@ -182,6 +209,35 @@ def resolve_region_from_slug(slug: str) -> str:
     return DEFAULT_REGION
 
 
+def _nationwide_copy(travel_intent: str, is_ko: bool) -> tuple[str, str, str]:
+    """(title, description, button) for a page that names no region."""
+    if travel_intent == "daybath":
+        if is_ko:
+            return (
+                "당일 입욕은 외부 사이트에서 검색하세요",
+                "이 페이지는 안내 글입니다. 라쿠텐 트래블에서 일본 전국의 당일 입욕을 검색할 수 있습니다.",
+                "라쿠텐에서 일본 당일 입욕 검색 ↗",
+            )
+        return (
+            "Day-trip bathing — search on external sites",
+            "This page is a guide, not a booking form. The button opens "
+            "Rakuten Travel (day-bath search across Japan) in a new tab.",
+            "Search day-trip onsen in Japan on Rakuten ↗",
+        )
+    if is_ko:
+        return (
+            "예약은 외부 사이트에서 일본 온천 숙소를 검색하세요",
+            "이 페이지는 안내 글입니다. 라쿠텐 트래블에서 일본 전국의 온천 료칸을 검색할 수 있습니다.",
+            "라쿠텐에서 일본 온천 료칸 검색 ↗",
+        )
+    return (
+        "Book via external sites — search onsen stays in Japan",
+        "This page is a guide, not a booking form. The button opens "
+        "Rakuten Travel in a new tab to search onsen ryokan across Japan.",
+        "Search onsen ryokan in Japan on Rakuten ↗",
+    )
+
+
 def rakuten_context(slug: str, *, lang: str = "en") -> dict[str, Any]:
     """Template vars for booking CTA (Rakuten Travel)."""
     region = resolve_region_from_slug(slug)
@@ -192,7 +248,11 @@ def rakuten_context(slug: str, *, lang: str = "en") -> dict[str, Any]:
     )
     region_label = label_ko if is_ko else label_en
 
-    if is_ko:
+    if region == DEFAULT_REGION:
+        booking_title, booking_desc, rakuten_button_label = _nationwide_copy(
+            travel_intent, is_ko
+        )
+    elif is_ko:
         if travel_intent == "daybath":
             booking_title = (
                 f"당일 입욕은 외부 사이트에서 {region_label} 지역을 검색하세요"
