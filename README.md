@@ -1,166 +1,140 @@
-# OKOnsen
+# OK Onsen
 
-| | |
-|--|--|
-| **Live** | [https://okonsen.net](https://okonsen.net) |
-| **GitHub** | [starful/okonsen](https://github.com/starful/okonsen) |
-| **Hub ID** | `okonsen` |
-| **GA4** | Property `529097565` · GSC `sc-domain:okonsen.net` |
-| **GCS** | `ok-project-assets/okonsen/` · Places: `lodging`, `spa`, `tourist_attraction` |
+Map of onsen and ryokan in Japan, with guides. English and Korean. Live at [okonsen.net](https://okonsen.net).
 
-Flask-based web service for discovering onsen/ryokan with multilingual content, map filtering, and generated markdown-driven data.
-
-## Highlights
-
-- Server-rendered pages with Flask + Jinja templates.
-- Frontend map/list UI in `app/static/js/main.js`.
-- Content source in markdown (`app/content`) compiled into JSON.
-- No runtime DB dependency for core read paths.
-- Optional automation for content generation, image processing, and deployment.
+This README is the only development document for the site.
 
 ## Stack
 
-- Backend: Python, Flask, flask-compress, Gunicorn
-- Frontend: HTML/CSS, vanilla JavaScript (ES modules), Google Maps JS API
-- Content/Data: Markdown + frontmatter -> `app/static/json/onsen_data.json`
-- Infra: Docker, Cloud Build, Cloud Run
+Python 3.10, Flask, Jinja, vanilla JavaScript, Google Maps. No database for content: Markdown is compiled to JSON. Runs on Cloud Run.
 
-## Required Environment Variables
-
-Create `.env` (or export in your shell):
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-GOOGLE_MAPS_API_KEY=your_google_maps_browser_key
-```
-
-`GOOGLE_MAPS_API_KEY` is injected into `index.html` from Flask. No map key is hardcoded in templates.
-
-## Local Run
+## Run locally
 
 ```bash
-pip install -r requirements.txt
-python3 script/build_data.py
-python3 -m flask --app app run --port 8080
-# or: python3 app/__init__.py
-```
-
-Open `http://localhost:8080`.
-
-## Tests
-
-```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
-python3 script/build_data.py
-pytest tests/ -v
+python script/build_data.py
+flask --app app run --port 8080
 ```
 
-Cloud Build runs `pytest` before the Docker image is built (`cloudbuild.yaml`).
+Open http://localhost:8080. The map needs `GOOGLE_MAPS_API_KEY`; other pages work without it.
 
-## Build/Generation Scripts
-
-- `script/guide_generator.py`: generates guide markdown
-- `script/onsen_generator.py`: generates onsen markdown
-- `script/fetch_images.py`: fetches images
-- `script/optimize_images.py`: compresses/resizes images
-- `script/build_data.py`: builds JSON + sitemap
-
-## Deployment Script
-
-`deploy.sh` is now step-oriented and does not force all operations every time.
-
-### Modes
+## Test
 
 ```bash
-./deploy.sh --full
-./deploy.sh --content-only
-./deploy.sh --images-only
-./deploy.sh --build-only
-./deploy.sh --deploy-only
+python script/build_data.py && pytest -q
 ```
 
-### Optional flags
-
-```bash
-./deploy.sh --full --with-git --with-deploy
-```
-
-- `--with-git`: `git add/commit/push`
-- `--with-deploy`: runs `gcloud builds submit`
-
-### Optional env overrides
-
-```bash
-GCS_BUCKET=gs://your-bucket/path GCP_PROJECT_ID=your-project ./deploy.sh --images-only
-```
-
-## Cloud Run Deployment (Recommended)
-
-Do not rely on `.env` in Cloud Run. Secrets are injected at deploy time via Cloud Run secret bindings.
-
-`cloudbuild.yaml` pipeline:
-
-1. Run pytest
-2. Build and push Docker image
-3. Deploy to Cloud Run with secrets (`OKONSEN_GOOGLE_MAPS_API_KEY`, `GEMINI_API_KEY`)
-
-```bash
-./deploy.sh --deploy-only
-# or
-gcloud builds submit --project starful-258005
-```
-
-## Secret Safety
-
-- `.env` and `.env.*` are excluded from Docker/Cloud Build context.
-- Added `.dockerignore` and `.gcloudignore` to prevent accidental secret uploads.
-
-## Project Structure
+## Layout
 
 ```text
-okonsen/
-├── app/
-│   ├── __init__.py          # Flask app factory & blueprint wiring
-│   ├── config.py            # paths, env, constants
-│   ├── data_cache.py        # onsen JSON cache
-│   ├── content_loader.py    # guide/markdown helpers
-│   ├── images.py            # GCS URLs, OG/social images
-│   ├── seo.py               # URL normalization, share meta
-│   ├── reactions.py         # Firestore reactions API
-│   ├── family_sites.py      # cross-site footer links
-│   ├── content_new.py       # "new" badge enrichment
-│   ├── routes/
-│   │   ├── static_routes.py # sitemap, robots, images, about
-│   │   ├── pages.py         # home, guide hub
-│   │   ├── guides.py        # guide detail
-│   │   └── onsen.py         # onsen detail, map API, social card
-│   ├── content/             # markdown source
-│   ├── static/
-│   │   ├── css/
-│   │   ├── images/
-│   │   ├── js/main.js
-│   │   └── json/onsen_data.json
-│   └── templates/
-├── tests/
-│   ├── test_routes.py
-│   ├── test_seo.py
-│   └── test_reactions.py
-├── script/
-├── deploy.sh
-├── Dockerfile
-├── cloudbuild.yaml
-├── requirements.txt
-└── requirements-dev.txt
+app/
+  __init__.py            app factory
+  config.py              constants, core pages, categories
+  routes/                pages, onsen, guides, static files
+  content/               <id>_en.md, <id>_ko.md
+  content/guides/        guide articles
+  data_cache.py          loads the built JSON
+  content_loader.py      reads Markdown
+  seo.py                 canonical, redirects, 410 list
+  rakuten_affiliate.py   Rakuten Travel links with measurement IDs
+  agoda_partners.py  agoda_cta.py  amazon_affiliate.py
+  reactions.py           like button
+  family_sites.py        links between the OK sites
+  static/  templates/
+script/                  build, writing, images, index checks
+visitkit/                anonymous visit log
+tests/
 ```
 
-## Notes
+## Pages
 
-- Flask routes are split into blueprints under `app/routes/`; behavior and URLs are unchanged from the monolithic layout.
-- Legacy/unused JS modules were removed from `app/static/js` to avoid mixed domain logic.
-- Keep generated content and static assets versioned carefully when using `--with-git`.
+| Path | Content |
+|---|---|
+| `/` | Map, filters, list |
+| `/onsen/<id>` | Onsen page. The id ends in `_en` or `_ko` |
+| `/guides`, `/guide/<id>` | Guides |
+| `/compare` | Compare saved places |
+| `/api/onsens` | Map data |
+| `/api/reactions/<slug>` | Like counts |
+| `/social/<slug>.jpg`, `/card/<id>` | Share images and cards |
+| `/sitemap.xml`, `/robots.txt`, `/ads.txt` | Crawlers |
 
-## OK Admin (Work Hub)
+## Content format
 
-- **Pipeline:** `onsen_generator` + guides → images → optimize → build (items before guides in registry)
-- **Git / Deploy:** Ship prep → Review & merge · Deploy from `main` via Hub or `./deploy.sh`
-- [okadmin/README.md](../okadmin/README.md)
+```yaml
+---
+lang: en
+title: ...
+date: '2026-04-12'
+summary: ...
+lat: 33.3088
+lng: 131.5033
+address: Beppu, Oita
+categories: [Luxury, Great View, Private Bath]
+thumbnail: ...
+seo_title: ...          # optional
+seo_description: ...    # optional
+---
+```
+
+Categories: Private Bath, Tattoo OK, Great View, Luxury, Local. Quality checks are in `script/content_quality.py` and `script/content_guards.py`.
+
+## Editing rules
+
+- Markdown in `app/content` is the source. Run `python script/build_data.py` after editing it.
+- Do not change `date`. Change `updated` only when the body really changed.
+- Do not change URLs, canonical, robots or hreflang without a redirect plan.
+- Keep language versions of a page in step.
+- Do not invent prices, opening hours, visits or authors. Link to the official source instead.
+- Never commit `.env`, key files, databases or logs. Check `git status` before every commit.
+
+## Settings
+
+Put local values in `.env`.
+
+| Name | Use |
+|---|---|
+| `GOOGLE_MAPS_API_KEY` | Browser map |
+| `GOOGLE_PLACES_API_KEY` | Photo script |
+| `AFFILIATE_OKONSEN_ENABLED`, `AMAZON_OKONSEN_ENABLED` | Affiliate boxes on or off |
+| `AGODA_PARTNERS_CID`, `AMAZON_JP_TAG` | Affiliate accounts |
+| `STORE_BACKEND`, `FIRESTORE_COLLECTION`, `FIRESTORE_PROJECT` | Visit log storage (SQLite locally, Firestore in production) |
+| `VISITLOG_SECRET` or `SESSION_SECRET` | Signs visit-log requests |
+| `REACTIONS_COLLECTION` | Firestore collection for the like button |
+| `SITE_URL`, `PORT` | Canonical base URL, server port (8080) |
+
+## Scripts
+
+| Script | Use |
+|---|---|
+| `build_data.py` | Markdown to JSON and sitemaps |
+| `onsen_generator.py`, `guide_generator.py` | Write new pages |
+| `fetch_images.py`, `optimize_images.py` | Photos |
+| `check_index_health.py`, `index_status_report.py`, `gsc_reindex_audit.py` | Search index checks |
+| `fix_mixed_language.py`, `fix_markdown_frontmatter.py` | Content repairs |
+
+The writing scripts import `site_llm` from a shared folder next to the repository. It is not part of this repository, so a plain clone can run, build and test the site but cannot generate articles.
+
+## Deploy
+
+Merging to `main` does not deploy. A deploy uploads the local folder with Cloud Build:
+
+```bash
+./deploy.sh --deploy-only
+```
+
+The build runs the tests, builds the image and updates Cloud Run. Secrets come from Secret Manager. `Dockerfile` and `cloudbuild.yaml` are not in this repository yet, so deploy from the maintainer's folder, on an up-to-date `main` with no unfinished files. Do not use `--with-git`: it adds every file in the folder.
+
+## After a deploy
+
+1. Open `/`, one onsen page, one guide, `/sitemap.xml` and `/robots.txt`.
+2. Resubmit the sitemap in Search Console.
+3. If needed, inspect the core pages by hand. They are listed in `CORE_GUIDE_BASES` and `CORE_ONSEN_IDS` in `app/config.py`.
+4. Check that an old URL still returns 301 or 410 as listed in `app/seo.py`.
+
+Do not request indexing for `/card/*`, redirected URLs or removed URLs. Do not use the Indexing API; it is not for this type of page.
+
+## License
+
+All rights reserved.
