@@ -1,4 +1,4 @@
-"""Agoda Partners CTA context for OK Onsen — replaces the retired A8.net banners."""
+"""Agoda Partners CTA context for OK Onsen."""
 
 from __future__ import annotations
 

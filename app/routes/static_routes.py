@@ -53,7 +53,7 @@ def favicon_ico():
 
 @static_bp.route("/static/images/<path:filename>")
 def serve_images(filename):
-    """이미지는 GCS가 기준 — okadmin 업로드 즉시 반영."""
+    """이미지는 GCS가 기준 — 업로드 즉시 반영."""
     images_root = os.path.join(STATIC_DIR, "images")
     if any(x in filename for x in ["favicon", "apple-touch"]):
         local_path = os.path.join(images_root, filename)
