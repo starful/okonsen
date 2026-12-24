@@ -82,6 +82,11 @@ def privacy_page():
     return render_template("privacy.html")
 
 
+@static_bp.route("/terms")
+def terms_page():
+    return render_template("terms.html")
+
+
 @static_bp.route("/contact")
 @static_bp.route("/contact.html")
 def contact_page():
